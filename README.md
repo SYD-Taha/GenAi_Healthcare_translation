@@ -28,7 +28,7 @@ A browser-based multilingual speech translator designed for healthcare professio
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GenAi_Healthcare_translation.git
+git clone https://github.com/SYD-Taha/GenAi_Healthcare_translation.git
 cd GenAi_Healthcare_translation
 ```
 
